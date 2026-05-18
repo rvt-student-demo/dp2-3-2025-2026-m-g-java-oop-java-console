@@ -1,7 +1,6 @@
-package rvt;
-
 public class App {
     public static void main(String[] args) {
-        // Your code goes here...
+        Scanner scanner = new Scanner(System.in);
+        
     }
 }
